@@ -1,0 +1,14 @@
+# The libraries this project needs, with the exact versions we tested (Python 3.12, macOS).
+# Install them with:  pip install -r requirements.txt
+
+# --- The simulator and the expert data ---
+minigrid==3.3.0          # the grid world; includes the BabyAI levels
+gymnasium==1.4.0         # the standard reset()/step() interface that MiniGrid uses
+minari[hdf5,hf]==0.6.0   # downloads expert datasets (hdf5 = file format, hf = Hugging Face download)
+
+# --- The language model and fine-tuning (used later, on Colab) ---
+transformers==5.27.1     # loads and runs Qwen3
+trl==1.20.0              # SFTTrainer: trains a model on example prompts and answers
+peft==0.22.0             # LoRA: trains a small add-on instead of the whole model
+datasets==5.2.0          # loads our JSONL training files
+bitsandbytes==0.51.0     # squeezes Qwen3-4B into 4-bit numbers so it fits on a free GPU

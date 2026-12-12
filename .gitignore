@@ -1,0 +1,25 @@
+# Files listed here are never tracked or uploaded by Git.
+
+# --- Python leftovers (recreated automatically) ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Data: large, and our scripts can download or rebuild it ---
+# "data/*" ignores everything inside data/. The "!" line makes one exception,
+# so the empty folder itself still shows up in the repo.
+data/*
+!data/.gitkeep
+
+# --- Trained model files: too big for Git ---
+outputs/
+checkpoints/
+*.safetensors
+
+# --- Secrets ---
+.env
+
+# --- macOS and editor leftovers ---
+.DS_Store
+.vscode/
