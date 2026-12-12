@@ -5,6 +5,7 @@
 minigrid==3.3.0          # the grid world; includes the BabyAI levels
 gymnasium==1.4.0         # the standard reset()/step() interface that MiniGrid uses
 minari[hdf5,hf]==0.6.0   # downloads expert datasets (hdf5 = file format, hf = Hugging Face download)
+pillow==13.0.0           # minari needs this to open datasets, but doesn't install it itself
 
 # --- The language model and fine-tuning (used later, on Colab) ---
 transformers==5.27.1     # loads and runs Qwen3
