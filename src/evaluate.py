@@ -3,6 +3,8 @@
 Run it with:  python src/evaluate.py random
               python src/evaluate.py random --episodes 20     (a quicker test run)
               python src/evaluate.py qwen                     (untrained Qwen3-0.6B, about 1 hour)
+              python src/evaluate.py qwen-lora                (Qwen3-0.6B after LoRA training)
+              python src/evaluate.py qwen-4b-fewshot          (Qwen3-4B shown 6 solved examples)
 
 Every agent plays the same tasks: seeds 0, 1, 2, ... on each level. None of these
 seeds appear in the expert recordings, so the tasks are new to every agent.
@@ -88,12 +90,16 @@ class QwenAgent:
     def reset(self):
         pass
 
+    def messages(self, obs):
+        """The chat the model reads for this step. The few-shot agent changes only this."""
+        return build_prompt(obs)
+
     def reply(self, obs):
         # The chat template wraps the messages in the special markers Qwen was trained on.
         # enable_thinking=False: Qwen3 can "think out loud" before answering, but we want
         # just the action. Training on Colab must use the same setting.
         text = self.tokenizer.apply_chat_template(
-            build_prompt(obs),
+            self.messages(obs),
             tokenize=False,
             add_generation_prompt=True,
             enable_thinking=False,
@@ -103,6 +109,7 @@ class QwenAgent:
         with self.torch.no_grad():
             output = self.model.generate(
                 **inputs,
+                **self.reused_work(text, inputs),
                 max_new_tokens=8,   # the longest action, "turn right", is only a few tokens
                 do_sample=False,    # always pick the most likely word, so runs are repeatable
                 temperature=None,   # these three only matter when sampling; unset them
@@ -113,6 +120,10 @@ class QwenAgent:
         # The output starts with the prompt. Keep only the new tokens: the answer.
         answer = output[0, inputs["input_ids"].shape[1]:]
         return self.tokenizer.decode(answer, skip_special_tokens=True)
+
+    def reused_work(self, text, inputs):
+        """Extra settings for generate(). Nothing here; the few-shot agent uses it to save time."""
+        return {}
 
 
 class QwenLoRAAgent(QwenAgent):
@@ -146,7 +157,87 @@ class QwenLoRAAgent(QwenAgent):
         self.model.eval()
 
 
-AGENTS = {"random": RandomAgent, "qwen": QwenAgent, "qwen-lora": QwenLoRAAgent}
+class FewShotQwenAgent(QwenAgent):
+    """Qwen3-4B, untrained, shown a few solved examples before each question.
+
+    This tests whether a bigger model can learn the task from examples in the prompt alone
+    ("in-context learning"), without any training.
+    """
+
+    name = "qwen3-4b-fewshot"
+    model_id = "Qwen/Qwen3-4B"   # about 8 GB; downloaded on the first run
+    training_file = PROJECT / "data" / "sft" / "train.jsonl"
+
+    def __init__(self):
+        if not self.training_file.exists():
+            raise SystemExit("No training examples found. Run src/make_dataset.py first.")
+        super().__init__()
+        self.examples = self.pick_examples()
+        self.fixed_part = None   # filled in at the first step; see reused_work()
+
+    def pick_examples(self):
+        """Take one expert example for each of the six actions, so every action is shown once.
+
+        The examples come from the training file, so they never overlap with the test tasks.
+        """
+        chosen = {}
+        with open(self.training_file) as file:
+            for line in file:
+                example = json.loads(line)
+                action = example["completion"][0]["content"]
+                if action not in chosen:
+                    chosen[action] = example
+                if len(chosen) == len(ALLOWED_ACTIONS):
+                    break
+        return [chosen[action] for action in ALLOWED_ACTIONS]
+
+    def messages(self, obs):
+        # The rules first, then each example as an earlier question and answer, then the
+        # real question. To the model it looks like a chat where it already answered correctly.
+        rules, question = build_prompt(obs)
+        chat = [rules]
+        for example in self.examples:
+            chat.append(example["prompt"][1])        # the example's question
+            chat.append(example["completion"][0])    # the expert's answer
+        chat.append(question)
+        return chat
+
+    def reused_work(self, text, inputs):
+        """Read the rules and examples once, and reuse that work at every step.
+
+        The rules and examples are the same at every step (about 580 of the 720 tokens).
+        The first time, the model reads them and we keep its notes on them (its "KV cache").
+        After that, each step starts from a copy of those notes and only reads the new
+        question. The answers are exactly the same, about 3 times faster.
+        """
+        import copy
+
+        if self.fixed_part is None:
+            # Cut the finished prompt text just before the real question. (Formatting the
+            # examples on their own would not work: the chat template writes the last
+            # message of a chat slightly differently, so the text wouldn't match.)
+            fixed_text = text[: text.rindex("<|im_start|>user")]
+            fixed_ids = self.tokenizer(fixed_text, return_tensors="pt").input_ids.to(self.device)
+            with self.torch.no_grad():
+                notes = self.model(fixed_ids, use_cache=True).past_key_values
+            self.fixed_part = (fixed_ids, notes)
+
+        fixed_ids, notes = self.fixed_part
+        # Safety check: the prompt must really start with the part we read before.
+        start = inputs["input_ids"][0, : fixed_ids.shape[1]]
+        if not self.torch.equal(start, fixed_ids[0]):
+            raise RuntimeError("The prompt no longer starts with the saved rules and examples.")
+
+        # generate() adds to the notes as it goes, so give it a copy and keep the original clean.
+        return {"cache": copy.deepcopy(notes)}
+
+
+AGENTS = {
+    "random": RandomAgent,
+    "qwen": QwenAgent,
+    "qwen-lora": QwenLoRAAgent,
+    "qwen-4b-fewshot": FewShotQwenAgent,
+}
 
 
 # ---------------------------------------------------------------------------
