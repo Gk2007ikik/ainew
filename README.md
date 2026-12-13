@@ -3,7 +3,7 @@
 Fine-tuning Qwen3-0.6B with LoRA to turn plain-English commands, such as
 "go to the green ball", into robot actions in the BabyAI simulator (MiniGrid).
 
-**Status:** setting up. Nothing has been trained and there are no results yet.
+**Status:** three of the four agents are trained and tested (see [Results](#results)). The few-shot Qwen3-4B comparison is still to do.
 
 ## The idea
 
@@ -26,6 +26,29 @@ Each agent will play the same 200 fresh, seeded tasks per level. We will measure
 - **Valid-action rate:** how often the reply is one of the six allowed actions
 - **Steps vs expert:** how many steps it takes compared with the expert
 - **Held-out success:** success on a level or colour it never saw in training
+
+## Results
+
+200 fresh tasks per level (seeds the expert data never used), at most 64 steps per task for every agent.
+
+| Agent | GoToLocal | PickupLoc | OpenDoor | PutNextLocal | **Overall** | Valid replies | Steps vs expert | Held-out colour |
+|---|---|---|---|---|---|---|---|---|
+| Random actions | 31.0% | 12.0% | 7.5% | 0.0% | **12.6%** | 100% | 6.9x | 13.5% |
+| Qwen3-0.6B, untrained | 8.5% | 0.5% | 0.0% | 0.0% | **2.2%** | 99.9% | 1.0x | 3.2% |
+| Qwen3-0.6B + LoRA | 87.0% | 81.0% | 58.5% | 72.0% | **74.6%** | 100% | 1.0x | 82.5% |
+
+- The untrained model answers "go forward" almost every time. Its replies are valid, but it walks
+  into a wall, so it does worse than random. It only wins when the target starts straight ahead.
+- After LoRA training (1 epoch, 1.7% of the weights), it completes three in four tasks, and when it
+  succeeds it uses about as many steps as the expert.
+- Every failed task ran out of steps rather than ending in a wrong move. Most of the model's
+  mistakes are which way to turn: the prompt only describes the robot's 7x7 view, with no walls and
+  no memory, while the expert knows the whole room.
+- Held-out colour: missions that mention purple were never trained on, and the model did as well on
+  them as on the others. Purple objects did still appear in training descriptions, so this tests
+  new missions, not a colour the model has never seen.
+
+Full per-task details are in `results/`. Reproduce with `python src/evaluate.py random|qwen|qwen-lora`.
 
 ## Setup
 
