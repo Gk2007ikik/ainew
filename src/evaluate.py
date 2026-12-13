@@ -115,7 +115,36 @@ class QwenAgent:
         return self.tokenizer.decode(answer, skip_special_tokens=True)
 
 
-AGENTS = {"random": RandomAgent, "qwen": QwenAgent}
+class QwenLoRAAgent(QwenAgent):
+    """Qwen3-0.6B plus the LoRA adapter trained in notebooks/train_lora.ipynb.
+
+    Everything else (the prompt, the settings, the reply) is inherited from QwenAgent, so the
+    only difference between the two agents is the training.
+    """
+
+    name = "qwen3-0.6b-lora"
+    adapter_folder = PROJECT / "outputs" / "qwen3-0.6b-lora"
+
+    def __init__(self):
+        # Check first, so we don't spend time loading the model for nothing.
+        if not (self.adapter_folder / "adapter_config.json").exists():
+            raise SystemExit(
+                f"No adapter found in {self.adapter_folder}.\n"
+                "Train one with notebooks/train_lora.ipynb, then unzip it there."
+            )
+        super().__init__()
+
+        from peft import PeftModel
+
+        # Put the adapter on top of the model, then fold it into the model's own numbers,
+        # so each step runs as fast as the untrained model.
+        self.model = PeftModel.from_pretrained(self.model, self.adapter_folder)
+        self.model = self.model.merge_and_unload()
+        self.model.to(self.device)
+        self.model.eval()
+
+
+AGENTS = {"random": RandomAgent, "qwen": QwenAgent, "qwen-lora": QwenLoRAAgent}
 
 
 # ---------------------------------------------------------------------------
