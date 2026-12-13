@@ -18,6 +18,7 @@ Python 3.12, with dependencies pinned in `requirements.txt` (`python3.12 -m venv
 .venv/bin/python src/make_dataset.py         # write data/sft/{train,validation,held_out}.jsonl
 .venv/bin/python src/evaluate.py random      # score an agent -> results/random.json (~12 s)
 .venv/bin/python src/evaluate.py random --episodes 20   # quicker run
+.venv/bin/python src/evaluate.py qwen        # untrained Qwen3-0.6B on the Mac GPU, about 1 hour
 ```
 
 There is no test suite or linter. Each script's `__main__` block is its check. `describe.py` should print "2 steps forward", "2 steps forward and 1 step left", "2 steps right", and "a green ball 3 steps forward" for seed 0. `download_data.py` exits with an error if any recording fails to replay. `first_look.py` opens a GUI window.
@@ -39,6 +40,7 @@ Data conventions that hold across files:
 - Action numbers are 0–5 (`turn left, turn right, go forward, pick up, drop, toggle`). Action 6 `done` is never used by the expert.
 - Success means final reward > 0.
 - MiniGrid prints a line when it re-rolls a room on reset; scripts hide it with `contextlib.redirect_stdout`.
-- Step limits per level are 64 / 64 / 576 / 128 (GoToLocal / PickupLoc / OpenDoor / PutNextLocal). OpenDoor's long limit makes language-model evaluation slow, and capping it is still an open decision.
+- `evaluate.py` caps every agent at `MAX_STEPS = 64` steps per task on every level (`--max-steps` to change). The levels' own limits are 64 / 64 / 576 / 128, but the expert never needs more than 25 steps, and a failing language model would otherwise take hours on OpenDoor.
+- `QwenAgent` uses the chat template with `enable_thinking=False` and greedy decoding. LoRA training must format prompts the same way. It runs on Apple GPU (`mps`) at about 77 ms per step. The 4-bit Qwen3-4B agent needs `bitsandbytes`, which requires CUDA, so it runs on Colab.
 - `data/` is gitignored and rebuilt by the scripts. `results/` is tracked.
 - Commits are one per script, with messages like `Add <script>.py: <what it does>`.

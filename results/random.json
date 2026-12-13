@@ -1,6 +1,7 @@
 {
   "agent": "random",
   "episodes_per_level": 200,
+  "max_steps": 64,
   "levels": {
     "GoToLocal": {
       "episodes": 200,
@@ -22,30 +23,30 @@
     },
     "OpenDoor": {
       "episodes": 200,
-      "success_rate": 0.435,
+      "success_rate": 0.075,
       "valid_action_rate": 1.0,
-      "steps_vs_expert": 33.50255801031663,
-      "seen_color_success": 0.43243243243243246,
-      "held_out_color_success": 0.4666666666666667,
+      "steps_vs_expert": 5.496693121693122,
+      "seen_color_success": 0.07567567567567568,
+      "held_out_color_success": 0.06666666666666667,
       "held_out_color_episodes": 15
     },
     "PutNextLocal": {
       "episodes": 200,
-      "success_rate": 0.02,
+      "success_rate": 0,
       "valid_action_rate": 1.0,
-      "steps_vs_expert": 11.594444444444445,
-      "seen_color_success": 0.027777777777777776,
+      "steps_vs_expert": null,
+      "seen_color_success": 0,
       "held_out_color_success": 0,
       "held_out_color_episodes": 56
     }
   },
   "overall": {
     "episodes": 800,
-    "success_rate": 0.22125,
+    "success_rate": 0.12625,
     "valid_action_rate": 1.0,
-    "steps_vs_expert": 20.17618144567297,
-    "seen_color_success": 0.228486646884273,
-    "held_out_color_success": 0.18253968253968253,
+    "steps_vs_expert": 6.856774138952357,
+    "seen_color_success": 0.12462908011869436,
+    "held_out_color_success": 0.1349206349206349,
     "held_out_color_episodes": 126
   },
   "episode_details": [
@@ -3653,7 +3654,7 @@
       "seed": 0,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -3661,8 +3662,8 @@
     {
       "seed": 1,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 333,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3671,7 +3672,7 @@
       "seed": 2,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -3679,8 +3680,8 @@
     {
       "seed": 3,
       "mission": "open the door in front of you",
-      "success": true,
-      "steps": 461,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3689,7 +3690,7 @@
       "seed": 4,
       "mission": "open a door behind you",
       "success": true,
-      "steps": 453,
+      "steps": 47,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -3697,8 +3698,8 @@
     {
       "seed": 5,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 108,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -3706,8 +3707,8 @@
     {
       "seed": 6,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 191,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -3716,7 +3717,7 @@
       "seed": 7,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "OpenDoor"
@@ -3724,8 +3725,8 @@
     {
       "seed": 8,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 177,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -3734,7 +3735,7 @@
       "seed": 9,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -3743,7 +3744,7 @@
       "seed": 10,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -3751,8 +3752,8 @@
     {
       "seed": 11,
       "mission": "open a door behind you",
-      "success": true,
-      "steps": 132,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -3761,7 +3762,7 @@
       "seed": 12,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -3770,7 +3771,7 @@
       "seed": 13,
       "mission": "open the door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -3778,8 +3779,8 @@
     {
       "seed": 14,
       "mission": "open the door on your right",
-      "success": true,
-      "steps": 472,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3788,7 +3789,7 @@
       "seed": 15,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -3796,8 +3797,8 @@
     {
       "seed": 16,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 206,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -3806,7 +3807,7 @@
       "seed": 17,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -3814,8 +3815,8 @@
     {
       "seed": 18,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 89,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -3823,8 +3824,8 @@
     {
       "seed": 19,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 467,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3833,7 +3834,7 @@
       "seed": 20,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3841,8 +3842,8 @@
     {
       "seed": 21,
       "mission": "open the door behind you",
-      "success": true,
-      "steps": 91,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -3851,7 +3852,7 @@
       "seed": 22,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -3859,8 +3860,8 @@
     {
       "seed": 23,
       "mission": "open the grey door",
-      "success": true,
-      "steps": 90,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -3869,7 +3870,7 @@
       "seed": 24,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3878,7 +3879,7 @@
       "seed": 25,
       "mission": "open the door on your left",
       "success": true,
-      "steps": 11,
+      "steps": 18,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -3887,7 +3888,7 @@
       "seed": 26,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3896,7 +3897,7 @@
       "seed": 27,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -3904,8 +3905,8 @@
     {
       "seed": 28,
       "mission": "open the grey door",
-      "success": true,
-      "steps": 215,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -3913,8 +3914,8 @@
     {
       "seed": 29,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 113,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -3923,7 +3924,7 @@
       "seed": 30,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -3931,8 +3932,8 @@
     {
       "seed": 31,
       "mission": "open the door behind you",
-      "success": true,
-      "steps": 274,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -3940,8 +3941,8 @@
     {
       "seed": 32,
       "mission": "open a door behind you",
-      "success": true,
-      "steps": 350,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -3950,7 +3951,7 @@
       "seed": 33,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "OpenDoor"
@@ -3959,7 +3960,7 @@
       "seed": 34,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -3967,8 +3968,8 @@
     {
       "seed": 35,
       "mission": "open the grey door",
-      "success": true,
-      "steps": 45,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -3976,8 +3977,8 @@
     {
       "seed": 36,
       "mission": "open the yellow door",
-      "success": true,
-      "steps": 81,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -3986,7 +3987,7 @@
       "seed": 37,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -3995,7 +3996,7 @@
       "seed": 38,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4004,7 +4005,7 @@
       "seed": 39,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4012,8 +4013,8 @@
     {
       "seed": 40,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 566,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4022,7 +4023,7 @@
       "seed": 41,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4030,8 +4031,8 @@
     {
       "seed": 42,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 207,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -4039,8 +4040,8 @@
     {
       "seed": 43,
       "mission": "open the yellow door",
-      "success": true,
-      "steps": 185,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4049,7 +4050,7 @@
       "seed": 44,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4058,7 +4059,7 @@
       "seed": 45,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4066,8 +4067,8 @@
     {
       "seed": 46,
       "mission": "open the red door",
-      "success": true,
-      "steps": 498,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4075,8 +4076,8 @@
     {
       "seed": 47,
       "mission": "open the yellow door",
-      "success": true,
-      "steps": 107,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4084,8 +4085,8 @@
     {
       "seed": 48,
       "mission": "open a door behind you",
-      "success": true,
-      "steps": 402,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4094,7 +4095,7 @@
       "seed": 49,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4102,8 +4103,8 @@
     {
       "seed": 50,
       "mission": "open the red door",
-      "success": true,
-      "steps": 156,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4112,7 +4113,7 @@
       "seed": 51,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4120,8 +4121,8 @@
     {
       "seed": 52,
       "mission": "open the yellow door",
-      "success": true,
-      "steps": 475,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4129,8 +4130,8 @@
     {
       "seed": 53,
       "mission": "open the door behind you",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 32,
       "invalid_replies": 0,
       "expert_steps": 3,
       "level": "OpenDoor"
@@ -4138,8 +4139,8 @@
     {
       "seed": 54,
       "mission": "open the door behind you",
-      "success": true,
-      "steps": 337,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4147,8 +4148,8 @@
     {
       "seed": 55,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 27,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4157,7 +4158,7 @@
       "seed": 56,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4166,7 +4167,7 @@
       "seed": 57,
       "mission": "open a door on your right",
       "success": true,
-      "steps": 159,
+      "steps": 50,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4175,7 +4176,7 @@
       "seed": 58,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4184,7 +4185,7 @@
       "seed": 59,
       "mission": "open the door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 3,
       "level": "OpenDoor"
@@ -4193,7 +4194,7 @@
       "seed": 60,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -4201,8 +4202,8 @@
     {
       "seed": 61,
       "mission": "open the door on your left",
-      "success": true,
-      "steps": 36,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -4211,7 +4212,7 @@
       "seed": 62,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4220,7 +4221,7 @@
       "seed": 63,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4229,7 +4230,7 @@
       "seed": 64,
       "mission": "open the door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4237,8 +4238,8 @@
     {
       "seed": 65,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 86,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 3,
       "level": "OpenDoor"
@@ -4246,8 +4247,8 @@
     {
       "seed": 66,
       "mission": "open the door on your right",
-      "success": true,
-      "steps": 86,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4256,7 +4257,7 @@
       "seed": 67,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4264,8 +4265,8 @@
     {
       "seed": 68,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 465,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4273,8 +4274,8 @@
     {
       "seed": 69,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 560,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4283,7 +4284,7 @@
       "seed": 70,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4292,7 +4293,7 @@
       "seed": 71,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4300,8 +4301,8 @@
     {
       "seed": 72,
       "mission": "open the door on your right",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 42,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4310,7 +4311,7 @@
       "seed": 73,
       "mission": "open the door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4319,7 +4320,7 @@
       "seed": 74,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4328,7 +4329,7 @@
       "seed": 75,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4337,7 +4338,7 @@
       "seed": 76,
       "mission": "open the door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4345,8 +4346,8 @@
     {
       "seed": 77,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 75,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4354,8 +4355,8 @@
     {
       "seed": 78,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 82,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4364,7 +4365,7 @@
       "seed": 79,
       "mission": "open a door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4373,7 +4374,7 @@
       "seed": 80,
       "mission": "open the blue door",
       "success": true,
-      "steps": 134,
+      "steps": 43,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4381,8 +4382,8 @@
     {
       "seed": 81,
       "mission": "open a door on your right",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 49,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4390,8 +4391,8 @@
     {
       "seed": 82,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 466,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4400,7 +4401,7 @@
       "seed": 83,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "OpenDoor"
@@ -4409,7 +4410,7 @@
       "seed": 84,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4417,8 +4418,8 @@
     {
       "seed": 85,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 54,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4427,7 +4428,7 @@
       "seed": 86,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4435,8 +4436,8 @@
     {
       "seed": 87,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 282,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4445,7 +4446,7 @@
       "seed": 88,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4454,7 +4455,7 @@
       "seed": 89,
       "mission": "open a door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4462,8 +4463,8 @@
     {
       "seed": 90,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 46,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4471,8 +4472,8 @@
     {
       "seed": 91,
       "mission": "open the red door",
-      "success": true,
-      "steps": 23,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 3,
       "level": "OpenDoor"
@@ -4481,7 +4482,7 @@
       "seed": 92,
       "mission": "open a door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4490,7 +4491,7 @@
       "seed": 93,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4499,7 +4500,7 @@
       "seed": 94,
       "mission": "open the red door",
       "success": true,
-      "steps": 118,
+      "steps": 58,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "OpenDoor"
@@ -4508,7 +4509,7 @@
       "seed": 95,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -4517,7 +4518,7 @@
       "seed": 96,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4526,7 +4527,7 @@
       "seed": 97,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4534,8 +4535,8 @@
     {
       "seed": 98,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 19,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4543,8 +4544,8 @@
     {
       "seed": 99,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 176,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4552,8 +4553,8 @@
     {
       "seed": 100,
       "mission": "open the grey door",
-      "success": true,
-      "steps": 367,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4562,7 +4563,7 @@
       "seed": 101,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -4571,7 +4572,7 @@
       "seed": 102,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4580,7 +4581,7 @@
       "seed": 103,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4589,7 +4590,7 @@
       "seed": 104,
       "mission": "open the door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4597,8 +4598,8 @@
     {
       "seed": 105,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 93,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4607,7 +4608,7 @@
       "seed": 106,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -4615,8 +4616,8 @@
     {
       "seed": 107,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 90,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4624,8 +4625,8 @@
     {
       "seed": 108,
       "mission": "open the blue door",
-      "success": true,
-      "steps": 190,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4633,8 +4634,8 @@
     {
       "seed": 109,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 509,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 3,
       "level": "OpenDoor"
@@ -4643,7 +4644,7 @@
       "seed": 110,
       "mission": "open a door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4651,8 +4652,8 @@
     {
       "seed": 111,
       "mission": "open the blue door",
-      "success": true,
-      "steps": 124,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4660,8 +4661,8 @@
     {
       "seed": 112,
       "mission": "open the door on your right",
-      "success": true,
-      "steps": 329,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4669,8 +4670,8 @@
     {
       "seed": 113,
       "mission": "open the yellow door",
-      "success": true,
-      "steps": 189,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4679,7 +4680,7 @@
       "seed": 114,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4688,7 +4689,7 @@
       "seed": 115,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4697,7 +4698,7 @@
       "seed": 116,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4705,8 +4706,8 @@
     {
       "seed": 117,
       "mission": "open the yellow door",
-      "success": true,
-      "steps": 254,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4715,7 +4716,7 @@
       "seed": 118,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4723,8 +4724,8 @@
     {
       "seed": 119,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 541,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4733,7 +4734,7 @@
       "seed": 120,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -4741,8 +4742,8 @@
     {
       "seed": 121,
       "mission": "open the green door",
-      "success": true,
-      "steps": 22,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4751,7 +4752,7 @@
       "seed": 122,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4760,7 +4761,7 @@
       "seed": 123,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4768,8 +4769,8 @@
     {
       "seed": 124,
       "mission": "open the blue door",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 27,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -4778,7 +4779,7 @@
       "seed": 125,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "OpenDoor"
@@ -4786,8 +4787,8 @@
     {
       "seed": 126,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 437,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4795,8 +4796,8 @@
     {
       "seed": 127,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 182,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4805,7 +4806,7 @@
       "seed": 128,
       "mission": "open a door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4813,8 +4814,8 @@
     {
       "seed": 129,
       "mission": "open a door behind you",
-      "success": true,
-      "steps": 401,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4823,7 +4824,7 @@
       "seed": 130,
       "mission": "open a door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4832,7 +4833,7 @@
       "seed": 131,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4841,7 +4842,7 @@
       "seed": 132,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -4849,8 +4850,8 @@
     {
       "seed": 133,
       "mission": "open the door in front of you",
-      "success": true,
-      "steps": 14,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4859,7 +4860,7 @@
       "seed": 134,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4868,7 +4869,7 @@
       "seed": 135,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4876,8 +4877,8 @@
     {
       "seed": 136,
       "mission": "open the grey door",
-      "success": true,
-      "steps": 192,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -4886,7 +4887,7 @@
       "seed": 137,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -4895,7 +4896,7 @@
       "seed": 138,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4904,7 +4905,7 @@
       "seed": 139,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4913,7 +4914,7 @@
       "seed": 140,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "OpenDoor"
@@ -4922,7 +4923,7 @@
       "seed": 141,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -4930,8 +4931,8 @@
     {
       "seed": 142,
       "mission": "open the blue door",
-      "success": true,
-      "steps": 69,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "OpenDoor"
@@ -4940,7 +4941,7 @@
       "seed": 143,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4949,7 +4950,7 @@
       "seed": 144,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4958,7 +4959,7 @@
       "seed": 145,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -4967,7 +4968,7 @@
       "seed": 146,
       "mission": "open a door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4975,8 +4976,8 @@
     {
       "seed": 147,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 116,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -4985,7 +4986,7 @@
       "seed": 148,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -4994,7 +4995,7 @@
       "seed": 149,
       "mission": "open a door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5002,8 +5003,8 @@
     {
       "seed": 150,
       "mission": "open the red door",
-      "success": true,
-      "steps": 162,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -5012,7 +5013,7 @@
       "seed": 151,
       "mission": "open the green door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5021,7 +5022,7 @@
       "seed": 152,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5030,7 +5031,7 @@
       "seed": 153,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5039,7 +5040,7 @@
       "seed": 154,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5047,8 +5048,8 @@
     {
       "seed": 155,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 39,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5056,8 +5057,8 @@
     {
       "seed": 156,
       "mission": "open a door on your left",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 56,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -5066,7 +5067,7 @@
       "seed": 157,
       "mission": "open the door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5074,8 +5075,8 @@
     {
       "seed": 158,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 44,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5084,7 +5085,7 @@
       "seed": 159,
       "mission": "open a door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5093,7 +5094,7 @@
       "seed": 160,
       "mission": "open the door on your right",
       "success": true,
-      "steps": 135,
+      "steps": 2,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -5101,8 +5102,8 @@
     {
       "seed": 161,
       "mission": "open the green door",
-      "success": true,
-      "steps": 63,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -5111,7 +5112,7 @@
       "seed": 162,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -5120,7 +5121,7 @@
       "seed": 163,
       "mission": "open the grey door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -5129,7 +5130,7 @@
       "seed": 164,
       "mission": "open the door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -5138,7 +5139,7 @@
       "seed": 165,
       "mission": "open a door behind you",
       "success": true,
-      "steps": 338,
+      "steps": 25,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5147,7 +5148,7 @@
       "seed": 166,
       "mission": "open a door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5156,7 +5157,7 @@
       "seed": 167,
       "mission": "open a door behind you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -5164,8 +5165,8 @@
     {
       "seed": 168,
       "mission": "open the door on your left",
-      "success": true,
-      "steps": 246,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -5174,7 +5175,7 @@
       "seed": 169,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 2,
       "level": "OpenDoor"
@@ -5182,8 +5183,8 @@
     {
       "seed": 170,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 214,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5191,8 +5192,8 @@
     {
       "seed": 171,
       "mission": "open the door behind you",
-      "success": true,
-      "steps": 25,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5200,8 +5201,8 @@
     {
       "seed": 172,
       "mission": "open the green door",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 28,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -5210,7 +5211,7 @@
       "seed": 173,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -5219,7 +5220,7 @@
       "seed": 174,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5227,8 +5228,8 @@
     {
       "seed": 175,
       "mission": "open the green door",
-      "success": true,
-      "steps": 543,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -5237,7 +5238,7 @@
       "seed": 176,
       "mission": "open the door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5246,7 +5247,7 @@
       "seed": 177,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "OpenDoor"
@@ -5254,8 +5255,8 @@
     {
       "seed": 178,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 383,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "OpenDoor"
@@ -5263,8 +5264,8 @@
     {
       "seed": 179,
       "mission": "open the purple door",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 33,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "OpenDoor"
@@ -5272,8 +5273,8 @@
     {
       "seed": 180,
       "mission": "open the grey door",
-      "success": true,
-      "steps": 151,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5282,7 +5283,7 @@
       "seed": 181,
       "mission": "open the door on your right",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 4,
       "level": "OpenDoor"
@@ -5290,8 +5291,8 @@
     {
       "seed": 182,
       "mission": "open a door in front of you",
-      "success": true,
-      "steps": 314,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 3,
       "level": "OpenDoor"
@@ -5300,7 +5301,7 @@
       "seed": 183,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5309,7 +5310,7 @@
       "seed": 184,
       "mission": "open the red door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5317,8 +5318,8 @@
     {
       "seed": 185,
       "mission": "open the door in front of you",
-      "success": true,
-      "steps": 71,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5326,8 +5327,8 @@
     {
       "seed": 186,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 396,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5335,8 +5336,8 @@
     {
       "seed": 187,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 445,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5344,8 +5345,8 @@
     {
       "seed": 188,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 212,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5354,7 +5355,7 @@
       "seed": 189,
       "mission": "open the yellow door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -5363,7 +5364,7 @@
       "seed": 190,
       "mission": "open the blue door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5371,8 +5372,8 @@
     {
       "seed": 191,
       "mission": "open a door on your left",
-      "success": true,
-      "steps": 184,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5380,8 +5381,8 @@
     {
       "seed": 192,
       "mission": "open the blue door",
-      "success": true,
-      "steps": 243,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "OpenDoor"
@@ -5390,7 +5391,7 @@
       "seed": 193,
       "mission": "open a door in front of you",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "OpenDoor"
@@ -5398,8 +5399,8 @@
     {
       "seed": 194,
       "mission": "open a door behind you",
-      "success": true,
-      "steps": 70,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -5408,7 +5409,7 @@
       "seed": 195,
       "mission": "open the purple door",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5416,8 +5417,8 @@
     {
       "seed": 196,
       "mission": "open the purple door",
-      "success": true,
-      "steps": 500,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "OpenDoor"
@@ -5426,7 +5427,7 @@
       "seed": 197,
       "mission": "open the door on your left",
       "success": false,
-      "steps": 576,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5434,8 +5435,8 @@
     {
       "seed": 198,
       "mission": "open a door on your right",
-      "success": true,
-      "steps": 32,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "OpenDoor"
@@ -5443,8 +5444,8 @@
     {
       "seed": 199,
       "mission": "open a door on your right",
-      "success": false,
-      "steps": 576,
+      "success": true,
+      "steps": 17,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "OpenDoor"
@@ -5453,7 +5454,7 @@
       "seed": 0,
       "mission": "put the green ball next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -5462,7 +5463,7 @@
       "seed": 1,
       "mission": "put the yellow key next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -5471,7 +5472,7 @@
       "seed": 2,
       "mission": "put the blue ball next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 20,
       "level": "PutNextLocal"
@@ -5480,7 +5481,7 @@
       "seed": 3,
       "mission": "put the red key next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -5489,7 +5490,7 @@
       "seed": 4,
       "mission": "put the blue key next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -5498,7 +5499,7 @@
       "seed": 5,
       "mission": "put the grey key next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 18,
       "level": "PutNextLocal"
@@ -5507,7 +5508,7 @@
       "seed": 6,
       "mission": "put the red box next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -5516,7 +5517,7 @@
       "seed": 7,
       "mission": "put the purple ball next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5525,7 +5526,7 @@
       "seed": 8,
       "mission": "put the blue key next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5534,7 +5535,7 @@
       "seed": 9,
       "mission": "put the green key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -5543,7 +5544,7 @@
       "seed": 10,
       "mission": "put the yellow key next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5552,7 +5553,7 @@
       "seed": 11,
       "mission": "put the red key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -5561,7 +5562,7 @@
       "seed": 12,
       "mission": "put the grey box next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5570,7 +5571,7 @@
       "seed": 13,
       "mission": "put the blue key next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5579,7 +5580,7 @@
       "seed": 14,
       "mission": "put the grey box next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5588,7 +5589,7 @@
       "seed": 15,
       "mission": "put the yellow key next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -5597,7 +5598,7 @@
       "seed": 16,
       "mission": "put the grey key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -5606,7 +5607,7 @@
       "seed": 17,
       "mission": "put the blue box next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -5615,7 +5616,7 @@
       "seed": 18,
       "mission": "put the purple key next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 22,
       "level": "PutNextLocal"
@@ -5624,7 +5625,7 @@
       "seed": 19,
       "mission": "put the red ball next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -5633,7 +5634,7 @@
       "seed": 20,
       "mission": "put the green key next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5642,7 +5643,7 @@
       "seed": 21,
       "mission": "put the red box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5651,7 +5652,7 @@
       "seed": 22,
       "mission": "put the blue key next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -5660,7 +5661,7 @@
       "seed": 23,
       "mission": "put the green key next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -5669,7 +5670,7 @@
       "seed": 24,
       "mission": "put the blue ball next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5678,7 +5679,7 @@
       "seed": 25,
       "mission": "put the red ball next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 19,
       "level": "PutNextLocal"
@@ -5687,7 +5688,7 @@
       "seed": 26,
       "mission": "put the grey key next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5696,7 +5697,7 @@
       "seed": 27,
       "mission": "put the blue ball next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -5705,7 +5706,7 @@
       "seed": 28,
       "mission": "put the grey box next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -5714,7 +5715,7 @@
       "seed": 29,
       "mission": "put the green key next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5723,7 +5724,7 @@
       "seed": 30,
       "mission": "put the blue key next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5732,7 +5733,7 @@
       "seed": 31,
       "mission": "put the yellow ball next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -5741,7 +5742,7 @@
       "seed": 32,
       "mission": "put the blue box next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 25,
       "level": "PutNextLocal"
@@ -5750,7 +5751,7 @@
       "seed": 33,
       "mission": "put the purple ball next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -5759,7 +5760,7 @@
       "seed": 34,
       "mission": "put the red box next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -5768,7 +5769,7 @@
       "seed": 35,
       "mission": "put the yellow key next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5777,7 +5778,7 @@
       "seed": 36,
       "mission": "put the yellow key next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -5786,7 +5787,7 @@
       "seed": 37,
       "mission": "put the blue box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -5795,7 +5796,7 @@
       "seed": 38,
       "mission": "put the red ball next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -5804,7 +5805,7 @@
       "seed": 39,
       "mission": "put the yellow box next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5813,7 +5814,7 @@
       "seed": 40,
       "mission": "put the blue box next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -5822,7 +5823,7 @@
       "seed": 41,
       "mission": "put the red box next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -5831,7 +5832,7 @@
       "seed": 42,
       "mission": "put the yellow key next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5840,7 +5841,7 @@
       "seed": 43,
       "mission": "put the purple box next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -5849,7 +5850,7 @@
       "seed": 44,
       "mission": "put the yellow ball next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5858,7 +5859,7 @@
       "seed": 45,
       "mission": "put the blue ball next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -5867,7 +5868,7 @@
       "seed": 46,
       "mission": "put the grey key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5876,7 +5877,7 @@
       "seed": 47,
       "mission": "put the green key next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -5885,7 +5886,7 @@
       "seed": 48,
       "mission": "put the green ball next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -5894,7 +5895,7 @@
       "seed": 49,
       "mission": "put the grey ball next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5903,7 +5904,7 @@
       "seed": 50,
       "mission": "put the green box next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 24,
       "level": "PutNextLocal"
@@ -5912,7 +5913,7 @@
       "seed": 51,
       "mission": "put the blue box next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5921,7 +5922,7 @@
       "seed": 52,
       "mission": "put the yellow key next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -5930,7 +5931,7 @@
       "seed": 53,
       "mission": "put the green ball next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 18,
       "level": "PutNextLocal"
@@ -5939,7 +5940,7 @@
       "seed": 54,
       "mission": "put the red key next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -5948,7 +5949,7 @@
       "seed": 55,
       "mission": "put the red key next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5957,7 +5958,7 @@
       "seed": 56,
       "mission": "put the grey ball next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -5966,7 +5967,7 @@
       "seed": 57,
       "mission": "put the yellow key next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -5975,7 +5976,7 @@
       "seed": 58,
       "mission": "put the green ball next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -5984,7 +5985,7 @@
       "seed": 59,
       "mission": "put the green ball next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -5993,7 +5994,7 @@
       "seed": 60,
       "mission": "put the red key next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -6002,7 +6003,7 @@
       "seed": 61,
       "mission": "put the blue box next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6010,8 +6011,8 @@
     {
       "seed": 62,
       "mission": "put the blue key next to the red ball",
-      "success": true,
-      "steps": 117,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -6019,8 +6020,8 @@
     {
       "seed": 63,
       "mission": "put the green box next to the yellow box",
-      "success": true,
-      "steps": 52,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6029,7 +6030,7 @@
       "seed": 64,
       "mission": "put the purple box next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6038,7 +6039,7 @@
       "seed": 65,
       "mission": "put the grey key next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6047,7 +6048,7 @@
       "seed": 66,
       "mission": "put the grey box next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6056,7 +6057,7 @@
       "seed": 67,
       "mission": "put the blue box next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6065,7 +6066,7 @@
       "seed": 68,
       "mission": "put the yellow key next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6074,7 +6075,7 @@
       "seed": 69,
       "mission": "put the red key next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6083,7 +6084,7 @@
       "seed": 70,
       "mission": "put the green box next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6092,7 +6093,7 @@
       "seed": 71,
       "mission": "put the grey key next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6101,7 +6102,7 @@
       "seed": 72,
       "mission": "put the purple key next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6110,7 +6111,7 @@
       "seed": 73,
       "mission": "put the red key next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6119,7 +6120,7 @@
       "seed": 74,
       "mission": "put the yellow key next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6128,7 +6129,7 @@
       "seed": 75,
       "mission": "put the grey key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 21,
       "level": "PutNextLocal"
@@ -6137,7 +6138,7 @@
       "seed": 76,
       "mission": "put the grey box next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6146,7 +6147,7 @@
       "seed": 77,
       "mission": "put the blue box next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6155,7 +6156,7 @@
       "seed": 78,
       "mission": "put the grey key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6164,7 +6165,7 @@
       "seed": 79,
       "mission": "put the grey box next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6173,7 +6174,7 @@
       "seed": 80,
       "mission": "put the grey key next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6182,7 +6183,7 @@
       "seed": 81,
       "mission": "put the red ball next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 21,
       "level": "PutNextLocal"
@@ -6191,7 +6192,7 @@
       "seed": 82,
       "mission": "put the grey box next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6200,7 +6201,7 @@
       "seed": 83,
       "mission": "put the purple box next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6209,7 +6210,7 @@
       "seed": 84,
       "mission": "put the purple ball next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6218,7 +6219,7 @@
       "seed": 85,
       "mission": "put the purple key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6227,7 +6228,7 @@
       "seed": 86,
       "mission": "put the red ball next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6236,7 +6237,7 @@
       "seed": 87,
       "mission": "put the green ball next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6245,7 +6246,7 @@
       "seed": 88,
       "mission": "put the blue box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 17,
       "level": "PutNextLocal"
@@ -6253,8 +6254,8 @@
     {
       "seed": 89,
       "mission": "put the yellow key next to the green ball",
-      "success": true,
-      "steps": 81,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -6263,7 +6264,7 @@
       "seed": 90,
       "mission": "put the green ball next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6272,7 +6273,7 @@
       "seed": 91,
       "mission": "put the yellow key next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -6281,7 +6282,7 @@
       "seed": 92,
       "mission": "put the blue ball next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -6290,7 +6291,7 @@
       "seed": 93,
       "mission": "put the blue box next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6299,7 +6300,7 @@
       "seed": 94,
       "mission": "put the green key next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6308,7 +6309,7 @@
       "seed": 95,
       "mission": "put the red ball next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6317,7 +6318,7 @@
       "seed": 96,
       "mission": "put the red ball next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6326,7 +6327,7 @@
       "seed": 97,
       "mission": "put the blue box next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -6335,7 +6336,7 @@
       "seed": 98,
       "mission": "put the blue key next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6344,7 +6345,7 @@
       "seed": 99,
       "mission": "put the yellow box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -6353,7 +6354,7 @@
       "seed": 100,
       "mission": "put the red box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6362,7 +6363,7 @@
       "seed": 101,
       "mission": "put the purple box next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 18,
       "level": "PutNextLocal"
@@ -6371,7 +6372,7 @@
       "seed": 102,
       "mission": "put the purple box next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6380,7 +6381,7 @@
       "seed": 103,
       "mission": "put the blue key next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6389,7 +6390,7 @@
       "seed": 104,
       "mission": "put the blue box next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6398,7 +6399,7 @@
       "seed": 105,
       "mission": "put the grey ball next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6407,7 +6408,7 @@
       "seed": 106,
       "mission": "put the grey box next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6416,7 +6417,7 @@
       "seed": 107,
       "mission": "put the purple box next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6425,7 +6426,7 @@
       "seed": 108,
       "mission": "put the purple ball next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6434,7 +6435,7 @@
       "seed": 109,
       "mission": "put the yellow ball next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 18,
       "level": "PutNextLocal"
@@ -6443,7 +6444,7 @@
       "seed": 110,
       "mission": "put the red ball next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -6452,7 +6453,7 @@
       "seed": 111,
       "mission": "put the green box next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -6461,7 +6462,7 @@
       "seed": 112,
       "mission": "put the red key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6470,7 +6471,7 @@
       "seed": 113,
       "mission": "put the blue box next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6479,7 +6480,7 @@
       "seed": 114,
       "mission": "put the purple ball next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6488,7 +6489,7 @@
       "seed": 115,
       "mission": "put the red key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6497,7 +6498,7 @@
       "seed": 116,
       "mission": "put the yellow box next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6506,7 +6507,7 @@
       "seed": 117,
       "mission": "put the purple box next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6515,7 +6516,7 @@
       "seed": 118,
       "mission": "put the purple key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6524,7 +6525,7 @@
       "seed": 119,
       "mission": "put the red key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 17,
       "level": "PutNextLocal"
@@ -6533,7 +6534,7 @@
       "seed": 120,
       "mission": "put the grey ball next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 17,
       "level": "PutNextLocal"
@@ -6542,7 +6543,7 @@
       "seed": 121,
       "mission": "put the purple key next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -6551,7 +6552,7 @@
       "seed": 122,
       "mission": "put the blue ball next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6560,7 +6561,7 @@
       "seed": 123,
       "mission": "put the blue key next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6569,7 +6570,7 @@
       "seed": 124,
       "mission": "put the yellow ball next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -6578,7 +6579,7 @@
       "seed": 125,
       "mission": "put the green box next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -6586,8 +6587,8 @@
     {
       "seed": 126,
       "mission": "put the red ball next to the blue ball",
-      "success": true,
-      "steps": 76,
+      "success": false,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6596,7 +6597,7 @@
       "seed": 127,
       "mission": "put the purple key next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6605,7 +6606,7 @@
       "seed": 128,
       "mission": "put the grey key next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -6614,7 +6615,7 @@
       "seed": 129,
       "mission": "put the red key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 18,
       "level": "PutNextLocal"
@@ -6623,7 +6624,7 @@
       "seed": 130,
       "mission": "put the purple box next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6632,7 +6633,7 @@
       "seed": 131,
       "mission": "put the red ball next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6641,7 +6642,7 @@
       "seed": 132,
       "mission": "put the green ball next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -6650,7 +6651,7 @@
       "seed": 133,
       "mission": "put the blue ball next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6659,7 +6660,7 @@
       "seed": 134,
       "mission": "put the green ball next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6668,7 +6669,7 @@
       "seed": 135,
       "mission": "put the red key next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 20,
       "level": "PutNextLocal"
@@ -6677,7 +6678,7 @@
       "seed": 136,
       "mission": "put the red key next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6686,7 +6687,7 @@
       "seed": 137,
       "mission": "put the yellow ball next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6695,7 +6696,7 @@
       "seed": 138,
       "mission": "put the grey box next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6704,7 +6705,7 @@
       "seed": 139,
       "mission": "put the yellow key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6713,7 +6714,7 @@
       "seed": 140,
       "mission": "put the yellow key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6722,7 +6723,7 @@
       "seed": 141,
       "mission": "put the yellow ball next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6731,7 +6732,7 @@
       "seed": 142,
       "mission": "put the red ball next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6740,7 +6741,7 @@
       "seed": 143,
       "mission": "put the grey ball next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 17,
       "level": "PutNextLocal"
@@ -6749,7 +6750,7 @@
       "seed": 144,
       "mission": "put the green ball next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6758,7 +6759,7 @@
       "seed": 145,
       "mission": "put the yellow box next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6767,7 +6768,7 @@
       "seed": 146,
       "mission": "put the blue ball next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6776,7 +6777,7 @@
       "seed": 147,
       "mission": "put the purple box next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6785,7 +6786,7 @@
       "seed": 148,
       "mission": "put the grey key next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6794,7 +6795,7 @@
       "seed": 149,
       "mission": "put the blue box next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -6803,7 +6804,7 @@
       "seed": 150,
       "mission": "put the blue box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6812,7 +6813,7 @@
       "seed": 151,
       "mission": "put the green box next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6821,7 +6822,7 @@
       "seed": 152,
       "mission": "put the blue ball next to the purple box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -6830,7 +6831,7 @@
       "seed": 153,
       "mission": "put the purple box next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6839,7 +6840,7 @@
       "seed": 154,
       "mission": "put the purple key next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6848,7 +6849,7 @@
       "seed": 155,
       "mission": "put the yellow ball next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6857,7 +6858,7 @@
       "seed": 156,
       "mission": "put the yellow box next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 20,
       "level": "PutNextLocal"
@@ -6866,7 +6867,7 @@
       "seed": 157,
       "mission": "put the red ball next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6875,7 +6876,7 @@
       "seed": 158,
       "mission": "put the green ball next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 5,
       "level": "PutNextLocal"
@@ -6884,7 +6885,7 @@
       "seed": 159,
       "mission": "put the yellow ball next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -6893,7 +6894,7 @@
       "seed": 160,
       "mission": "put the green box next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6902,7 +6903,7 @@
       "seed": 161,
       "mission": "put the purple key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -6911,7 +6912,7 @@
       "seed": 162,
       "mission": "put the red ball next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 15,
       "level": "PutNextLocal"
@@ -6920,7 +6921,7 @@
       "seed": 163,
       "mission": "put the yellow key next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -6929,7 +6930,7 @@
       "seed": 164,
       "mission": "put the purple key next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -6938,7 +6939,7 @@
       "seed": 165,
       "mission": "put the yellow ball next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -6947,7 +6948,7 @@
       "seed": 166,
       "mission": "put the green ball next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 20,
       "level": "PutNextLocal"
@@ -6956,7 +6957,7 @@
       "seed": 167,
       "mission": "put the red key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 22,
       "level": "PutNextLocal"
@@ -6965,7 +6966,7 @@
       "seed": 168,
       "mission": "put the green ball next to the grey key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -6974,7 +6975,7 @@
       "seed": 169,
       "mission": "put the green key next to the grey ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -6983,7 +6984,7 @@
       "seed": 170,
       "mission": "put the grey ball next to the yellow key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 14,
       "level": "PutNextLocal"
@@ -6992,7 +6993,7 @@
       "seed": 171,
       "mission": "put the green ball next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -7001,7 +7002,7 @@
       "seed": 172,
       "mission": "put the grey box next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -7010,7 +7011,7 @@
       "seed": 173,
       "mission": "put the blue box next to the purple key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -7019,7 +7020,7 @@
       "seed": 174,
       "mission": "put the purple key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 10,
       "level": "PutNextLocal"
@@ -7028,7 +7029,7 @@
       "seed": 175,
       "mission": "put the purple box next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -7037,7 +7038,7 @@
       "seed": 176,
       "mission": "put the green key next to the yellow box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -7046,7 +7047,7 @@
       "seed": 177,
       "mission": "put the red key next to the red box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -7055,7 +7056,7 @@
       "seed": 178,
       "mission": "put the yellow box next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 6,
       "level": "PutNextLocal"
@@ -7064,7 +7065,7 @@
       "seed": 179,
       "mission": "put the green key next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -7073,7 +7074,7 @@
       "seed": 180,
       "mission": "put the blue box next to the green box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 20,
       "level": "PutNextLocal"
@@ -7082,7 +7083,7 @@
       "seed": 181,
       "mission": "put the grey ball next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -7091,7 +7092,7 @@
       "seed": 182,
       "mission": "put the yellow box next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 18,
       "level": "PutNextLocal"
@@ -7100,7 +7101,7 @@
       "seed": 183,
       "mission": "put the red box next to the yellow ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 7,
       "level": "PutNextLocal"
@@ -7109,7 +7110,7 @@
       "seed": 184,
       "mission": "put the blue key next to the blue box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 9,
       "level": "PutNextLocal"
@@ -7118,7 +7119,7 @@
       "seed": 185,
       "mission": "put the purple key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"
@@ -7127,7 +7128,7 @@
       "seed": 186,
       "mission": "put the purple ball next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -7136,7 +7137,7 @@
       "seed": 187,
       "mission": "put the yellow key next to the green key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -7145,7 +7146,7 @@
       "seed": 188,
       "mission": "put the yellow key next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -7154,7 +7155,7 @@
       "seed": 189,
       "mission": "put the green ball next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 19,
       "level": "PutNextLocal"
@@ -7163,7 +7164,7 @@
       "seed": 190,
       "mission": "put the red key next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -7172,7 +7173,7 @@
       "seed": 191,
       "mission": "put the purple key next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 16,
       "level": "PutNextLocal"
@@ -7181,7 +7182,7 @@
       "seed": 192,
       "mission": "put the yellow key next to the purple ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 20,
       "level": "PutNextLocal"
@@ -7190,7 +7191,7 @@
       "seed": 193,
       "mission": "put the yellow key next to the grey box",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -7199,7 +7200,7 @@
       "seed": 194,
       "mission": "put the yellow ball next to the blue ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 23,
       "level": "PutNextLocal"
@@ -7208,7 +7209,7 @@
       "seed": 195,
       "mission": "put the green key next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 12,
       "level": "PutNextLocal"
@@ -7217,7 +7218,7 @@
       "seed": 196,
       "mission": "put the red key next to the green ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 8,
       "level": "PutNextLocal"
@@ -7226,7 +7227,7 @@
       "seed": 197,
       "mission": "put the red box next to the red ball",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 19,
       "level": "PutNextLocal"
@@ -7235,7 +7236,7 @@
       "seed": 198,
       "mission": "put the grey box next to the blue key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 13,
       "level": "PutNextLocal"
@@ -7244,7 +7245,7 @@
       "seed": 199,
       "mission": "put the purple key next to the red key",
       "success": false,
-      "steps": 128,
+      "steps": 64,
       "invalid_replies": 0,
       "expert_steps": 11,
       "level": "PutNextLocal"

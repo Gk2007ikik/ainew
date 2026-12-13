@@ -2,6 +2,7 @@
 
 Run it with:  python src/evaluate.py random
               python src/evaluate.py random --episodes 20     (a quicker test run)
+              python src/evaluate.py qwen                     (untrained Qwen3-0.6B, about 1 hour)
 
 Every agent plays the same tasks: seeds 0, 1, 2, ... on each level. None of these
 seeds appear in the expert recordings, so the tasks are new to every agent.
@@ -20,13 +21,18 @@ import gymnasium as gym
 from minigrid.utils.baby_ai_bot import BabyAIBot
 
 from download_data import ACTION_NAMES, LEVELS, PROJECT, load_level
-from make_dataset import ALLOWED_ACTIONS, HELD_OUT_COLOR
+from make_dataset import ALLOWED_ACTIONS, HELD_OUT_COLOR, build_prompt
 
 RESULTS_FOLDER = PROJECT / "results"
 
 # MiniGrid's "done" action does nothing in these levels. When an agent's reply isn't
 # one of the allowed actions, the robot does this instead: it loses a step but doesn't move.
 DO_NOTHING = ACTION_NAMES.index("done")
+
+# Every agent gets at most this many steps per task, on every level. The levels' own limits
+# go up to 576 (OpenDoor), which makes a language model that keeps failing very slow to test.
+# The expert never needs more than 25 steps on our tasks, so 64 still leaves plenty of room.
+MAX_STEPS = 64
 
 
 # ---------------------------------------------------------------------------
@@ -53,7 +59,63 @@ class RandomAgent:
         return self.rng.choice(ALLOWED_ACTIONS)
 
 
-AGENTS = {"random": RandomAgent}
+class QwenAgent:
+    """Shows a Qwen3 language model the prompt from build_prompt() and uses its answer."""
+
+    name = "qwen3-0.6b"
+    model_id = "Qwen/Qwen3-0.6B"
+
+    def __init__(self):
+        # Imported here, not at the top, so the random agent runs without loading PyTorch.
+        import torch
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        self.torch = torch
+        # Use the fastest chip available: an NVIDIA GPU (Colab), the Mac's GPU, or the CPU.
+        if torch.cuda.is_available():
+            self.device = "cuda"
+        elif torch.backends.mps.is_available():
+            self.device = "mps"
+        else:
+            self.device = "cpu"
+
+        # The first run downloads the model (about 1.5 GB) into the Hugging Face cache.
+        self.tokenizer = AutoTokenizer.from_pretrained(self.model_id)
+        self.model = AutoModelForCausalLM.from_pretrained(self.model_id, dtype="auto")
+        self.model.to(self.device)
+        self.model.eval()
+
+    def reset(self):
+        pass
+
+    def reply(self, obs):
+        # The chat template wraps the messages in the special markers Qwen was trained on.
+        # enable_thinking=False: Qwen3 can "think out loud" before answering, but we want
+        # just the action. Training on Colab must use the same setting.
+        text = self.tokenizer.apply_chat_template(
+            build_prompt(obs),
+            tokenize=False,
+            add_generation_prompt=True,
+            enable_thinking=False,
+        )
+        inputs = self.tokenizer(text, return_tensors="pt").to(self.device)
+
+        with self.torch.no_grad():
+            output = self.model.generate(
+                **inputs,
+                max_new_tokens=8,   # the longest action, "turn right", is only a few tokens
+                do_sample=False,    # always pick the most likely word, so runs are repeatable
+                temperature=None,   # these three only matter when sampling; unset them
+                top_p=None,         # to stop transformers warning about them
+                top_k=None,
+            )
+
+        # The output starts with the prompt. Keep only the new tokens: the answer.
+        answer = output[0, inputs["input_ids"].shape[1]:]
+        return self.tokenizer.decode(answer, skip_special_tokens=True)
+
+
+AGENTS = {"random": RandomAgent, "qwen": QwenAgent}
 
 
 # ---------------------------------------------------------------------------
@@ -93,7 +155,7 @@ def expert_steps(env, seed):
             return steps
 
 
-def play_episode(env, agent, seed):
+def play_episode(env, agent, seed, max_steps=MAX_STEPS):
     """Let the agent play one task until it succeeds or runs out of steps."""
     obs = reset_quietly(env, seed)
     agent.reset()
@@ -110,7 +172,7 @@ def play_episode(env, agent, seed):
 
         obs, reward, terminated, truncated, _ = env.step(action)
         steps += 1
-        if terminated or truncated:
+        if terminated or truncated or steps >= max_steps:
             break
 
     return {
@@ -160,16 +222,21 @@ def summarise(episodes):
     }
 
 
-def evaluate(agent, levels, episodes_per_level):
+def evaluate(agent, levels, episodes_per_level, max_steps=MAX_STEPS):
     """Play every level and return all the scores, ready to save as JSON."""
-    results = {"agent": agent.name, "episodes_per_level": episodes_per_level, "levels": {}}
+    results = {
+        "agent": agent.name,
+        "episodes_per_level": episodes_per_level,
+        "max_steps": max_steps,
+        "levels": {},
+    }
     all_episodes = []
 
     for level in levels:
         env = gym.make(f"BabyAI-{level}-v0")
         episodes = []
         for seed in evaluation_seeds(level, episodes_per_level):
-            episode = play_episode(env, agent, seed)
+            episode = play_episode(env, agent, seed, max_steps)
             episode["expert_steps"] = expert_steps(env, seed)
             episode["level"] = level
             episodes.append(episode)
@@ -201,10 +268,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("agent", choices=AGENTS, help="which agent plays")
     parser.add_argument("--episodes", type=int, default=200, help="tasks per level")
+    parser.add_argument("--max-steps", type=int, default=MAX_STEPS, help="step limit per task")
     args = parser.parse_args()
 
     agent = AGENTS[args.agent]()
-    results = evaluate(agent, LEVELS, args.episodes)
+    results = evaluate(agent, LEVELS, args.episodes, args.max_steps)
     print_scores("Overall", results["overall"])
 
     RESULTS_FOLDER.mkdir(exist_ok=True)
