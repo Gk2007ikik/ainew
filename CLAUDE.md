@@ -42,4 +42,5 @@ There is no test suite. Scripts check themselves in `__main__`. For regression c
 - Success means final reward > 0.
 - `data/` and `outputs/` are gitignored. `results/` is tracked.
 - The Colab notebook trains in fp32 on GPUs below compute capability 8.0 (T4). `torch.cuda.is_bf16_supported()` is True there, but TRL's chunked loss fails.
+- Commit messages: no `Co-Authored-By` trailers.
 - Unzipping the adapter: `mkdir -p outputs` first, because macOS `unzip -d` won't create parent folders.
