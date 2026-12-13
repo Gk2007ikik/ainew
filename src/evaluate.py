@@ -130,7 +130,9 @@ class QwenLoRAAgent(QwenAgent):
         if not (self.adapter_folder / "adapter_config.json").exists():
             raise SystemExit(
                 f"No adapter found in {self.adapter_folder}.\n"
-                "Train one with notebooks/train_lora.ipynb, then unzip it there."
+                "Train one with notebooks/train_lora.ipynb, then unzip it there:\n"
+                "  mkdir -p outputs\n"
+                "  unzip ~/Downloads/qwen3-0.6b-lora.zip -d outputs/qwen3-0.6b-lora"
             )
         super().__init__()
 
