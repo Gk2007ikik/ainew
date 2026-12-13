@@ -12,4 +12,4 @@ transformers==5.27.1     # loads and runs Qwen3
 trl==1.20.0              # SFTTrainer: trains a model on example prompts and answers
 peft==0.22.0             # LoRA: trains a small add-on instead of the whole model
 datasets==5.2.0          # loads our JSONL training files
-bitsandbytes==0.51.0     # squeezes Qwen3-4B into 4-bit numbers so it fits on a free GPU
+bitsandbytes==0.51.0     # shrinks Qwen3-4B to 4-bit numbers so it uses far less GPU memory
